@@ -20,6 +20,8 @@ jobs:
           package-manager-cache: false
       - run: npm ci
         working-directory: package
+      - run: npm run build
+        working-directory: package
       - run: npm run copy_publish_files
         working-directory: package
       - run: npm publish

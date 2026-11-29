@@ -4,7 +4,10 @@
     "description": "A React date range picker implementation using @mui.",
     "author": "reschandreas",
     "license": "MIT",
-    "repository": "reschandreas/date-range-picker-mui",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/reschandreas/date-range-picker-mui.git"
+    },
     "main": "dist/index.js",
     "module": "dist/index.es.js",
     "jsnext:main": "dist/index.es.js",
@@ -17,7 +20,7 @@
         "typecheck": "tsc --noEmit",
         "build": "npm run typecheck && rollup -c",
         "copy_publish_files": "cp ../README.md .",
-        "prepublish": "npm run build && npm run copy_publish_files"
+        "prepublishOnly": "npm run build && npm run copy_publish_files"
     },
     "peerDependencies": {
         "@emotion/react": "^11.14.0",
