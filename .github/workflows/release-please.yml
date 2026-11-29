@@ -17,7 +17,4 @@ jobs:
       - uses: googleapis/release-please-action@v5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          release-type: node
-          package-name: date-range-picker-mui
-          path: package
           target-branch: main
